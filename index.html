@@ -1,11 +1,11 @@
-  <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fabrizio Pindave | Bartender & Desarrollador Web</title>
 <meta name="description" content="Portafolio de Fabrizio Pindave: coctelería, gestión de caja y desarrollo web. Bahía Blanca, Argentina.">
-<meta name="theme-color" content="#0a0c0f">
+<meta name="theme-color" content="#050505">
 <link rel="canonical" href="https://fabriziopindave09-ctrl.github.io/portafolio.me/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23151921'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23cfd5de'%3EFP%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
@@ -25,28 +25,28 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0c0f;--s1:#101318;--s2:#151921;--line:#232831;--txt:#a9b0bb;--hd:#f3f5f8;--si:#cfd5de;--st:#8d9db6;--ok:#5fb88a;color-scheme:dark}
+:root{--bg:#050505;--s1:#0d0d0d;--s2:#141414;--line:#2a2a2a;--txt:#b3b3b3;--hd:#fff;--si:#e0e0e0;--st:#bdbdbd;--ok:#7fcfa4;--hov:#555;--mut:#808080;--glow:rgba(255,255,255,.08);--bgrgb:5,5,5;--fh:'Cormorant Garamond';color-scheme:dark}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--bg);color:var(--txt);font:400 16px/1.65 'Plus Jakarta Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{font-family:'Space Grotesk',sans-serif;color:var(--hd);line-height:1.2}
+h1,h2,h3,h4{font-family:var(--fh),serif;color:var(--hd);line-height:1.2;letter-spacing:normal}
 a{color:inherit;text-decoration:none}
 ul{list-style:none}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 section{padding:96px 0}
 .alt{background:var(--s1);border-block:1px solid var(--line)}
 .sh{text-align:center;margin-bottom:56px}
-.sh h2{font-size:clamp(1.8rem,4vw,2.5rem);letter-spacing:-.02em}
+.sh h2{font-size:clamp(2rem,4.4vw,2.8rem)}
 .sh h2 span,.si{color:var(--si)}
 .sh p{margin-top:8px;font-size:.95rem}
 .sh:after{content:"";display:block;width:40px;height:2px;margin:18px auto 0;background:linear-gradient(90deg,transparent,var(--si),transparent)}
 /* header */
-header{position:fixed;inset:0 0 auto;z-index:40;background:rgba(10,12,15,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header{position:fixed;inset:0 0 auto;z-index:40;background:rgba(5,5,5,.8);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:12px;font:700 .95rem 'Space Grotesk';letter-spacing:.12em;color:var(--hd)}
-.logo b{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#e8ecf2,#8d96a5);color:#0a0c0f;letter-spacing:0}
+.logo b{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:linear-gradient(135deg,#e8ecf2,#8d96a5);color:#050505;letter-spacing:0}
 nav{display:none;gap:30px;align-items:center;font-size:.85rem;font-weight:500}
 nav a{color:var(--txt);transition:color .2s}
 nav a:hover{color:var(--hd)}
@@ -58,14 +58,22 @@ nav .cta:hover{background:var(--hd);color:var(--bg)}
 #mm a{display:block;padding:12px 0;border-bottom:1px solid var(--line)}
 @media(min-width:820px){nav{display:flex}#mb{display:none}}
 /* hero */
-.hero{min-height:100vh;display:flex;align-items:center;text-align:center;padding:130px 0 80px;position:relative;overflow:hidden;
-background:radial-gradient(60% 50% at 50% 0,rgba(141,157,182,.16),transparent 70%),linear-gradient(var(--line) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/64px 64px;
--webkit-mask-image:none}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,transparent 20%,var(--bg) 75%)}
-.hero .wrap{position:relative}
+.hero{min-height:100vh;display:flex;align-items:center;text-align:center;padding:130px 0 80px;position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(60% 50% at 50% 0,var(--glow),transparent 70%)}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,transparent 20%,var(--bg) 75%)}
+.hero .wrap{position:relative;z-index:2}
+/* fondo Fibonacci */
+.hero::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:var(--st);opacity:.55;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-66.50 -16.50 92.00 58.00'%3E%3Cg fill='none' stroke='%23000' stroke-linejoin='round'%3E%3Cg stroke-width='.16' stroke-opacity='.45'%3E%3Cpath d='M-1.000 0.000 L-0.000 0.000 L-0.000 1.000 L-1.000 1.000Z'/%3E%3Cpath d='M-1.000 0.000 L-1.000 1.000 L-2.000 1.000 L-2.000 0.000Z'/%3E%3Cpath d='M-0.000 0.000 L-2.000 0.000 L-2.000 -2.000 L-0.000 -2.000Z'/%3E%3Cpath d='M-0.000 1.000 L-0.000 -2.000 L3.000 -2.000 L3.000 1.000Z'/%3E%3Cpath d='M-2.000 1.000 L3.000 1.000 L3.000 6.000 L-2.000 6.000Z'/%3E%3Cpath d='M-2.000 -2.000 L-2.000 6.000 L-10.000 6.000 L-10.000 -2.000Z'/%3E%3Cpath d='M3.000 -2.000 L-10.000 -2.000 L-10.000 -15.000 L3.000 -15.000Z'/%3E%3Cpath d='M3.000 6.000 L3.000 -15.000 L24.000 -15.000 L24.000 6.000Z'/%3E%3Cpath d='M-10.000 6.000 L24.000 6.000 L24.000 40.000 L-10.000 40.000Z'/%3E%3Cpath d='M-10.000 -15.000 L-10.000 40.000 L-65.000 40.000 L-65.000 -15.000Z'/%3E%3C/g%3E%3Cpath d='M-0.000 0.000A1 1 0 0 1 -1.000 1.000A1 1 0 0 1 -2.000 0.000A2 2 0 0 1 -0.000 -2.000A3 3 0 0 1 3.000 1.000A5 5 0 0 1 -2.000 6.000A8 8 0 0 1 -10.000 -2.000A13 13 0 0 1 3.000 -15.000A21 21 0 0 1 24.000 6.000A34 34 0 0 1 -10.000 40.000A55 55 0 0 1 -65.000 -15.000' stroke-width='.45'/%3E%3C/g%3E%3C/svg%3E") 50% 50%/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-66.50 -16.50 92.00 58.00'%3E%3Cg fill='none' stroke='%23000' stroke-linejoin='round'%3E%3Cg stroke-width='.16' stroke-opacity='.45'%3E%3Cpath d='M-1.000 0.000 L-0.000 0.000 L-0.000 1.000 L-1.000 1.000Z'/%3E%3Cpath d='M-1.000 0.000 L-1.000 1.000 L-2.000 1.000 L-2.000 0.000Z'/%3E%3Cpath d='M-0.000 0.000 L-2.000 0.000 L-2.000 -2.000 L-0.000 -2.000Z'/%3E%3Cpath d='M-0.000 1.000 L-0.000 -2.000 L3.000 -2.000 L3.000 1.000Z'/%3E%3Cpath d='M-2.000 1.000 L3.000 1.000 L3.000 6.000 L-2.000 6.000Z'/%3E%3Cpath d='M-2.000 -2.000 L-2.000 6.000 L-10.000 6.000 L-10.000 -2.000Z'/%3E%3Cpath d='M3.000 -2.000 L-10.000 -2.000 L-10.000 -15.000 L3.000 -15.000Z'/%3E%3Cpath d='M3.000 6.000 L3.000 -15.000 L24.000 -15.000 L24.000 6.000Z'/%3E%3Cpath d='M-10.000 6.000 L24.000 6.000 L24.000 40.000 L-10.000 40.000Z'/%3E%3Cpath d='M-10.000 -15.000 L-10.000 40.000 L-65.000 40.000 L-65.000 -15.000Z'/%3E%3C/g%3E%3Cpath d='M-0.000 0.000A1 1 0 0 1 -1.000 1.000A1 1 0 0 1 -2.000 0.000A2 2 0 0 1 -0.000 -2.000A3 3 0 0 1 3.000 1.000A5 5 0 0 1 -2.000 6.000A8 8 0 0 1 -10.000 -2.000A13 13 0 0 1 3.000 -15.000A21 21 0 0 1 24.000 6.000A34 34 0 0 1 -10.000 40.000A55 55 0 0 1 -65.000 -15.000' stroke-width='.45'/%3E%3C/g%3E%3C/svg%3E") 50% 50%/contain no-repeat}
+#fxd{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;color:var(--st);opacity:.55;overflow:visible}
+.hero.fxd-on::after{display:none!important}
+#fxd.off *{animation-play-state:paused!important}
+@media(prefers-reduced-motion:no-preference){
+#fxd .dr{stroke-dasharray:1;animation:fxdraw var(--fxt,14s) cubic-bezier(.45,0,.25,1) var(--fxd,0s) infinite backwards}
+#fxd .dr.sq{animation-name:fxsq}}
+@keyframes fxdraw{0%{stroke-dashoffset:1}40%,66%{stroke-dashoffset:0}96%,100%{stroke-dashoffset:-1}}
+@keyframes fxsq{0%,6%{stroke-dashoffset:1}22%,70%{stroke-dashoffset:0}92%,100%{stroke-dashoffset:-1}}
 .badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border:1px solid var(--line);border-radius:99px;background:var(--s1);font-size:.8rem;margin-bottom:28px}
 .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(95,184,138,.18)}
-h1{font-size:clamp(2.6rem,8vw,5.2rem);letter-spacing:-.035em;font-weight:700}
+h1{font-size:clamp(3rem,9vw,6rem);font-weight:700}
 h1 span{background:linear-gradient(180deg,#fff,#8d96a5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .roles{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:28px 0}
 .roles span{padding:7px 16px;border:1px solid var(--line);border-radius:99px;font-size:.85rem;font-weight:500;color:var(--si);background:rgba(16,19,24,.7)}
@@ -74,7 +82,7 @@ h1 span{background:linear-gradient(180deg,#fff,#8d96a5);-webkit-background-clip:
 .btns{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:12px;font:600 .9rem 'Plus Jakarta Sans';border:1px solid var(--line);background:var(--s2);color:var(--hd);cursor:pointer;transition:.25s}
 .btn:hover{border-color:var(--st);transform:translateY(-2px)}
-.btn.p{background:linear-gradient(135deg,#eef1f5,#9aa3b2);color:#0a0c0f;border-color:transparent}
+.btn.p{background:linear-gradient(135deg,#fff,#a8a8a8);color:#050505;border-color:transparent}
 .btn.p:hover{box-shadow:0 10px 30px -10px rgba(207,213,222,.5)}
 /* cards */
 .card{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:28px;transition:.3s}
@@ -121,7 +129,11 @@ h1 span{background:linear-gradient(180deg,#fff,#8d96a5);-webkit-background-clip:
 .proj{display:grid;gap:24px}
 @media(min-width:820px){.proj{grid-template-columns:repeat(3,1fr)}}
 .proj .card{padding:0;overflow:hidden}
-.pv{height:170px;display:grid;place-items:center;background:radial-gradient(circle at 50% 120%,rgba(141,157,182,.22),transparent 70%),var(--bg);border-bottom:1px solid var(--line);font-size:3rem;color:var(--st)}
+.proj a.card{display:block}
+.pv{display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-bottom:1px solid var(--line);background:var(--bg)}
+.pb .go{display:inline-flex;align-items:center;gap:8px;margin-top:16px;font-size:.82rem;font-weight:600;color:var(--hd)}
+.pb .go i{font-size:1rem}
+.proj a.card:hover .go{color:var(--si);text-decoration:underline}
 .pb{padding:24px}
 .pb small{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--st)}
 .pb h3{font-size:1.15rem;margin:6px 0 8px}
@@ -205,9 +217,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="badge"><span class="dot"></span>Bahía Blanca, Argentina · Full Time</div>
 <h1>Fabrizio <span>Pindave</span></h1>
 <div class="roles">
-<span><i class="fas fa-martini-glass-citrus"></i>Bartender &amp; Coctelería</span>
-<span><i class="fas fa-code"></i>Desarrollador Web</span>
-<span><i class="fas fa-cash-register"></i>Gestión de Caja &amp; Salón</span>
+<span><i class="fas fa-martini-glass-citrus"></i>Bartender</span>
+<span><i class="fas fa-cash-register"></i>Gestión de caja y salón</span>
+<span><i class="fas fa-code"></i>Desarrollador web</span>
 </div>
 <p class="slogan">Excelencia en el servicio, sólido en el código.</p>
 <div class="btns">
@@ -224,12 +236,12 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="about">
 <div>
 <h3>Un perfil dinámico, adaptable y orientado a la excelencia.</h3>
-<p>Cuento con sólida experiencia en atención al cliente, servicio de barra, coctelería, salón y gestión de caja en entornos de alta concurrencia. He estado a cargo de turnos nocturnos de forma autónoma, con despacho eficiente de bebidas, cobros y resolución de consultas con precisión y temple bajo presión.</p>
-<p>En paralelo, mi formación en la <strong>Tecnicatura en Programación (UTN)</strong> me aporta una base analítica para resolver problemas mediante lógica de programación, con Python, HTML, C++ y Java.</p>
+<p>Profesional con sólida experiencia en atención al cliente, barra, coctelería, salón y gestión de caja en entornos dinámicos y de alta concurrencia. He estado a cargo de turnos de forma autónoma, con despacho ágil de bebidas, cierres de caja precisos y resolución de consultas con temple bajo presión.</p>
+<p>En paralelo sigo <strong>desarrollando páginas web</strong>: diseño y programo portafolios y sitios estáticos modernos con HTML, CSS y JavaScript, combinando una base analítica en programación con un enfoque de servicio orientado al detalle.</p>
 <div class="chips">
 <div class="chip"><i class="fas fa-headset"></i>Servicio al cliente</div>
 <div class="chip"><i class="fas fa-cash-register"></i>Gestión de caja y barra</div>
-<div class="chip"><i class="fas fa-brain"></i>Pensamiento lógico</div>
+<div class="chip"><i class="fas fa-code"></i>Desarrollo web</div>
 <div class="chip"><i class="fas fa-bolt"></i>Trabajo bajo presión</div>
 <div class="chip"><i class="fas fa-certificate"></i>Carnet de manipulador</div>
 <div class="chip"><i class="fas fa-clock"></i>Gestión autónoma</div>
@@ -238,9 +250,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="card hl">
 <h4><i class="fas fa-star" style="color:var(--si)"></i>Valor agregado</h4>
 <ul>
-<li><i class="fas fa-check"></i><span><strong>Atención ágil:</strong> capacidad comprobada para liderar el despacho de coctelería y servicio en eventos masivos o locales de alto volumen.</span></li>
-<li><i class="fas fa-check"></i><span><strong>Precisión financiera:</strong> cierre de caja diario, cobros integrales y control de inventario con rigor.</span></li>
-<li><i class="fas fa-check"></i><span><strong>Enfoque tecnológico:</strong> optimización de procesos digitales, gestión de comunidades y resolución de fallas de software.</span></li>
+<li><i class="fas fa-check"></i><span><strong>Atención ágil:</strong> despacho de coctelería y servicio en eventos y locales de alto volumen.</span></li>
+<li><i class="fas fa-check"></i><span><strong>Precisión financiera:</strong> cierre de caja diario, cobros integrales y control de inventario.</span></li>
+<li><i class="fas fa-check"></i><span><strong>Enfoque tecnológico:</strong> optimización de procesos digitales y resolución de fallas.</span></li>
 </ul>
 </div>
 </div>
@@ -261,56 +273,52 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="top"><span class="date">Abr 2026 – Sep 2026</span><i class="fas fa-martini-glass-citrus"></i></div>
 <h3>Chilla Calavera</h3><p class="role">Encargado de Barra y Caja / Mozo</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Av. Alem 306, Bahía Blanca</p>
-<p>Inicié en atención de mesas y fui promovido a responsable del sector de barra y caja.</p>
-<ul><li>Servicio de cerveza tirada desde canilla.</li><li>Preparación y despacho ágil de coctelería y tragos.</li><li>Gestión integral del cobro y cierre de caja del local.</li></ul>
+<p>Ingresé como mozo y fui promovido a responsable de barra y caja.</p>
+<ul><li>Servicio de cerveza tirada y despacho ágil de coctelería y tragos.</li><li>Gestión integral del cobro y cierre de caja del local.</li></ul>
 </article>
 
 <article class="card exp gastro">
 <div class="top"><span class="date">Ene 2026 – Feb 2026</span><i class="fas fa-beer-mug-empty"></i></div>
 <h3>Cerveza Patagonia – Refugio</h3><p class="role">Mozo / Runner</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Av. Alem 563, Bahía Blanca</p>
-<p>Atención directa a clientes y asesoramiento sobre la carta de cervezas artesanales.</p>
-<ul><li>Asesoramiento sobre distintas variedades de cerveza.</li><li>Toma y comanda eficiente de pedidos.</li><li>Asistencia general en orden y dinamismo de salón.</li></ul>
+<p>Atención y asesoramiento sobre variedades de cerveza artesanal.</p>
+<ul><li>Toma y comanda eficiente de pedidos; orden y dinamismo del salón.</li></ul>
 </article>
 
 <article class="card exp gastro">
 <div class="top"><span class="date">Sep 2025 – Dic 2025</span><i class="fas fa-mug-hot"></i></div>
-<h3>The Coffee Store</h3><p class="role">Mozo / Atención al Cliente</p>
+<h3>The Coffee Store</h3><p class="role">Mozo</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Parque de Mayo, Bahía Blanca</p>
-<p>Servicio de cafetería de alta calidad con atención personalizada.</p>
-<ul><li>Recomendaciones personalizadas a clientes.</li><li>Comandado y organización de mesas.</li><li>Servicio directo de alimentos y bebidas.</li></ul>
+<p>Recomendaciones personalizadas, comandado y servicio directo a mesa.</p>
 </article>
 
 <article class="card exp gastro">
 <div class="top"><span class="date">Jul 2025 – Ago 2025</span><i class="fas fa-utensils"></i></div>
 <h3>Revoque Café</h3><p class="role">Mozo de Salón</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Av. Alem 54, Bahía Blanca</p>
-<p>Atención eficiente en un local gastronómico de alto volumen de comensales.</p>
-<ul><li>Toma de pedidos y recomendaciones sobre el menú.</li><li>Experiencia acogedora y servicio rápido.</li></ul>
+<p>Atención de mesas en local de alto volumen; toma de pedidos y recomendaciones del menú.</p>
 </article>
 
 <article class="card exp tech">
 <div class="top"><span class="date">Feb 2025 – Jun 2025</span><i class="fas fa-boxes-stacked"></i></div>
 <h3>XT Regalos</h3><p class="role">Gestor de Caja y Repositor</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Chiclana 45, Bahía Blanca</p>
-<p>Gestión comercial y control de inventario en tienda.</p>
-<ul><li>Gestión y cierre de caja.</li><li>Reposición y mantenimiento del orden del stock.</li></ul>
+<p>Cierre de caja, atención al cliente, reposición de mercadería y orden del local.</p>
 </article>
 
 <article class="card exp gastro">
 <div class="top"><span class="date">Oct 2024 – Ene 2025</span><i class="fas fa-champagne-glasses"></i></div>
 <h3>Seven Producciones / Fvck Club</h3><p class="role">Barra / Mozo de Eventos</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Gorriti 50, Bahía Blanca</p>
-<p>Eventos masivos de alta concurrencia.</p>
-<ul><li>Despacho veloz de bebidas en barra.</li><li>Coordinación de equipo bajo alta presión.</li></ul>
+<p>Despacho veloz de bebidas y coordinación de equipo en eventos masivos de hasta 12 horas.</p>
 </article>
 
 <article class="card exp tech wide">
 <div class="top"><span class="date">Sep 2023 – Sep 2024</span><i class="fas fa-desktop"></i></div>
 <h3>Rushnet Cyber Café</h3><p class="role">Encargado Nocturno &amp; Community Manager</p>
 <p class="loc"><i class="fas fa-location-dot"></i>Lamadrid 118, Bahía Blanca</p>
-<p>Gestión autónoma del turno nocturno (22:00 a 05:00 hs) durante un año completo.</p>
-<ul><li>Cierre de caja diario con absoluta precisión.</li><li>Asistencia virtual y presencial a usuarios.</li><li>Mantenimiento de equipos de computación.</li><li>Gestión de redes y comunicación de la marca.</li></ul>
+<p>Gestión autónoma del turno nocturno (22:00 a 05:00) durante un año completo.</p>
+<ul><li>Cierre de caja diario con precisión; atención de usuarios de forma virtual y presencial.</li><li>Mantenimiento de equipos y gestión de redes y comunicación de la marca.</li></ul>
 </article>
 
 </div>
@@ -322,14 +330,14 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div class="sh"><h2>Habilidades &amp; <span>tecnología</span></h2><p>Competencias operativas y de programación.</p></div>
 <div class="grid2">
 <div class="card sk">
-<h3><i class="fas fa-wine-glass"></i>Gastronomía &amp; Coctelería</h3>
+<h3><i class="fas fa-wine-glass"></i>Gastronomía</h3>
 <p>Servicio de barra y salón en entornos de alta demanda.</p>
-<div class="tags"><span>Cerveza tirada</span><span>Coctelería clásica y de autor</span><span>Arqueo y cierre de caja</span><span>Atención en eventos</span><span>Servicio de salón</span><span>Atención al cliente</span></div>
+<div class="tags"><span>Coctelería</span><span>Cerveza tirada</span><span>Servicio de barra</span><span>Salón</span><span>Eventos masivos</span><span>Cierre de caja</span><span>Atención al cliente</span></div>
 </div>
 <div class="card sk">
-<h3><i class="fas fa-laptop-code"></i>Programación &amp; Tecnología</h3>
-<p>Base sólida en lógica, algoritmos y desarrollo web.</p>
-<div class="tags"><span>HTML5</span><span>CSS3</span><span>Python</span><span>C++</span><span>Java</span><span>POO y estructuras de datos</span><span>Community Management</span><span>Soporte técnico</span></div>
+<h3><i class="fas fa-laptop-code"></i>Desarrollo web</h3>
+<p>Sitios estáticos modernos y base sólida en programación.</p>
+<div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Diseño responsive</span><span>Python</span><span>C++</span><span>Java</span><span>POO</span><span>Soporte técnico</span><span>Community Mgmt</span></div>
 </div>
 </div>
 </div>
@@ -337,11 +345,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 
 <section id="proyectos">
 <div class="wrap">
-<div class="sh"><h2>Trabajo en <span>acción</span></h2><p>Donde el servicio de salón y barra se encuentra con el código.</p></div>
+<div class="sh"><h2>Trabajo en <span>acción</span></h2><p>Sitios que diseño y programo desde cero, sin frameworks.</p></div>
 <div class="proj">
-<div class="card"><div class="pv"><i class="fas fa-martini-glass-citrus"></i></div><div class="pb"><small>Gastronomía &amp; Barra</small><h3>Coctelería &amp; Cervecería</h3><p>Despacho ágil en eventos de alta demanda y barras con atención personalizada.</p></div></div>
-<div class="card"><div class="pv"><i class="fas fa-cash-register"></i></div><div class="pb"><small>Desarrollo Web</small><h3>Lógica de gestión de turnos</h3><p>Modelado de un sistema POS para el control diario de caja, basado en experiencia real de salón.</p></div></div>
-<div class="card"><div class="pv"><i class="fas fa-laptop-code"></i></div><div class="pb"><small>Diseño Web</small><h3>Páginas interactivas</h3><p>Sitios estáticos optimizados, portafolios y landing pages modernas.</p></div></div>
+<a class="card" href="https://github.com/fabriziopindave09-ctrl/portafolio.preview" target="_blank" rel="noopener" aria-label="Portafolios virtuales: ver repositorio en GitHub"><img class="pv" src="img/portafolio-preview.jpg" width="720" height="378" loading="lazy" alt="Vista previa del proyecto Portafolios virtuales"><div class="pb"><small>HTML · CSS · JS</small><h3>Portafolios virtuales</h3><p>Tu currículum en un solo link: portafolio con varios estilos de fondo y paletas de color, contacto directo y tarjeta de presentación con QR.</p><span class="go"><i class="fab fa-github"></i>Ver en GitHub</span></div></a>
+<a class="card" href="https://github.com/fabriziopindave09-ctrl/menus.preview" target="_blank" rel="noopener" aria-label="Menú digital con QR: ver repositorio en GitHub"><img class="pv" src="img/menus-preview.jpg" width="720" height="378" loading="lazy" alt="Vista previa del proyecto Menú digital con QR"><div class="pb"><small>HTML · CSS · JS</small><h3>Menú digital con QR</h3><p>Armá la carta de tu cafetería o bar: elegí colores, tipografía y fondo, y descargá el QR y el cartel listos para imprimir.</p><span class="go"><i class="fab fa-github"></i>Ver en GitHub</span></div></a>
+<a class="card" href="https://github.com/fabriziopindave09-ctrl/tienda.preview" target="_blank" rel="noopener" aria-label="Tiendas virtuales: ver repositorio en GitHub"><img class="pv" src="img/tienda-preview.jpg" width="720" height="378" loading="lazy" alt="Vista previa del proyecto Tiendas virtuales"><div class="pb"><small>HTML · CSS · JS</small><h3>Tiendas virtuales</h3><p>Catálogo con talles, carrito y pedido por WhatsApp para vender tu ropa desde un solo link.</p><span class="go"><i class="fab fa-github"></i>Ver en GitHub</span></div></a>
 </div>
 </div>
 </section>
@@ -353,23 +361,28 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <div>
 <h3><i class="fas fa-graduation-cap"></i>Formación académica</h3>
 <div class="card">
-<div class="eh"><div><h4>Tecnicatura en Programación</h4><em>UTN Bahía Blanca</em></div><span class="yr">2024 – 2025</span></div>
-<p>Conocimientos prácticos en Python, HTML, C++ y Java, enfocados en resolución de problemas y depuración.</p>
+<div class="eh"><div><h4>Tecnicatura en Programación</h4><em>UTN Bahía Blanca · Estudios incompletos</em></div><span class="yr">2024 – 2025</span></div>
+<p>Python, HTML, C++ y Java; creación de páginas y aplicaciones, resolución de problemas y depuración.</p>
 </div>
 <div class="card">
 <div class="eh"><div><h4>Bachiller en Ciencias Sociales</h4><em>EES N° 3</em></div><span class="yr">2018 – 2023</span></div>
-<p>Desarrollo de habilidades analíticas, comunicación efectiva e interacción social.</p>
+<p>Análisis crítico y comunicación efectiva.</p>
 </div>
 </div>
 <div>
 <h3><i class="fas fa-certificate"></i>Certificados e idiomas</h3>
 <div class="card">
-<div class="eh"><div><h4>Curso de Seguridad e Higiene</h4><em>Capacitación técnica</em></div><span class="yr ok">En curso 2026</span></div>
-<p>Normas de salubridad y gestión de riesgos operativos en ambientes laborales.</p>
+<div class="eh"><div><h4>Auxiliar en Seguridad e Higiene Laboral</h4><em>Capacitación técnica</em></div><span class="yr">2026 – Dic 2026</span></div>
+<p>Anexo CFP N° 406 · Casa Salesiana La Piedad, Bahía Blanca.</p>
+</div>
+<div class="card">
+<div class="eh"><div><h4>Curso Básico de Seguridad</h4><em>UTN Bahía Blanca</em></div><span class="yr">Dic 2026</span></div>
+<p>Capacitación en Seguridad según Ley 19587 · Sin vencimiento.</p>
 </div>
 <div class="card">
 <div class="mini"><i class="fas fa-shield-virus"></i><div><h5>Carnet de Manipulador de Alimentos</h5><p style="color:var(--ok)">Vigente</p></div></div>
 <div class="mini"><i class="fas fa-language"></i><div><h5>Idiomas</h5><p>Español (nativo) · Inglés (B1 intermedio)</p></div></div>
+<div class="mini"><i class="fas fa-user-check"></i><div><h5>Referencias</h5><p>A solicitud</p></div></div>
 </div>
 </div>
 </div>
@@ -448,6 +461,24 @@ async function sendForm(e){
 }
 function resetForm(){document.getElementById('cf').classList.remove('hide');document.getElementById('fok').classList.remove('show');}
 function downloadCV(){toast('Descargando currículum vitae...','fa-file-arrow-down');}
+// fondo Fibonacci que se dibuja solo (toma el SVG del mismo CSS y lo anima)
+(function(){
+  const H=document.querySelector('.hero');if(!H)return;
+  try{
+    const cs=getComputedStyle(H,'::after'),v=cs.webkitMaskImage||cs.maskImage||'';
+    const m=v.match(/url\("?(data:image\/svg\+xml,[^"]*)"?\)/);if(!m)return;
+    const s=decodeURIComponent(m[1].slice(m[1].indexOf(',')+1)).replace(/#000/g,'currentColor');
+    const d=new DOMParser().parseFromString(s,'image/svg+xml');if(d.querySelector('parsererror'))return;
+    const svg=document.importNode(d.documentElement,true);
+    svg.id='fxd';svg.setAttribute('aria-hidden','true');svg.removeAttribute('width');svg.removeAttribute('height');
+    const ps=svg.querySelectorAll('path');
+    ps.forEach((p,i)=>{p.setAttribute('pathLength','1');p.classList.add('dr');if(i<ps.length-1){p.classList.add('sq');p.style.setProperty('--fxd',(i*.3).toFixed(1)+'s')}});
+    svg.style.setProperty('--fxt','14s');
+    H.insertBefore(svg,H.firstChild);H.classList.add('fxd-on');
+    if('IntersectionObserver' in window)new IntersectionObserver(es=>svg.classList.toggle('off',!es[0].isIntersecting)).observe(H);
+  }catch(e){}
+})();
+
 </script>
 </body>
 </html>
